@@ -9,8 +9,10 @@ members = [
 	"day-06",
 	"day-07",
 	"day-08",
+	"day-09",
 ]
 
 [workspace.dependencies]
 aoc-utils = { version = "0", path = "../aoc-helpers/lib/aoc-utils" }
+img-easy = { version = "0", path = "../aoc-helpers/lib/img-easy" }
 path-finding = { version = "0", path = "../aoc-helpers/lib/path-finding" }

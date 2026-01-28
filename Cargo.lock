@@ -71,6 +71,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "day-09"
+version = "0.1.0"
+dependencies = [
+ "aoc-utils",
+ "img-easy",
+ "path-finding",
+]
+
+[[package]]
+name = "img-easy"
+version = "0.3.0"
+
+[[package]]
 name = "path-finding"
 version = "0.4.0"
 dependencies = [
