@@ -87,6 +87,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "day-11"
+version = "0.1.0"
+dependencies = [
+ "aoc-utils",
+]
+
+[[package]]
 name = "img-easy"
 version = "0.3.0"
 
